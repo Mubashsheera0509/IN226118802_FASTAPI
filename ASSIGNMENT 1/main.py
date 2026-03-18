@@ -26,7 +26,7 @@ def search_product(keyword: str):
 def sort_products():
     return sorted(products, key=lambda x: x["price"])
 
-# Q4: Pagination
+# Q4: Pagination problem
 @app.get("/page")
 def paginate(page: int = 1, limit: int = 2):
     start = (page - 1) * limit
